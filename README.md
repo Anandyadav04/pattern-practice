@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anandyadav04/pattern-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0125-valid-palindrome](https://github.com/Anandyadav04/pattern-practice/tree/master/0125-valid-palindrome) |
 | [0796-rotate-string](https://github.com/Anandyadav04/pattern-practice/tree/master/0796-rotate-string) |
+| [3894-traffic-signal-color](https://github.com/Anandyadav04/pattern-practice/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -53,11 +54,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [3894-traffic-signal-color](https://github.com/Anandyadav04/pattern-practice/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/Anandyadav04/pattern-practice/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Anandyadav04/pattern-practice/tree/master/0007-reverse-integer) |
+| [3894-traffic-signal-color](https://github.com/Anandyadav04/pattern-practice/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
